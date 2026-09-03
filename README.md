@@ -30,7 +30,7 @@ The main objectives of this project are:
 
 ---
 
-## 📊 Dataset
+## Dataset
 
 ### MNIST Handwritten Digit Dataset
 
@@ -56,7 +56,7 @@ from tensorflow.keras.datasets import mnist
 
 ---
 
-## 🧠 What is Striding?
+## What is Striding?
 
 In a convolution operation, a filter/kernel moves across the input image to extract features.
 
@@ -82,7 +82,7 @@ a convolution with a larger stride can produce a feature map with significantly 
 
 ---
 
-## 🔍 Why is Striding Important?
+## Why is Striding Important?
 
 Striding is useful because it can:
 
@@ -96,7 +96,7 @@ However, using a very large stride can also cause the model to lose fine-grained
 
 ---
 
-## 🏗️ Project Workflow
+## Project Workflow
 
 The notebook follows a practical CNN workflow:
 
@@ -120,7 +120,7 @@ Understand Spatial Downsampling
 
 ---
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 * **Python**
 * **TensorFlow**
@@ -132,7 +132,7 @@ Understand Spatial Downsampling
 
 ---
 
-## 🔑 Key Concepts Covered
+## Key Concepts Covered
 
 ### 1. Convolution
 
@@ -161,7 +161,7 @@ Increasing the stride reduces the height and width of the resulting feature map.
 
 ---
 
-## 🧪 Practical Experiment
+## Practical Experiment
 
 The notebook demonstrates convolution using Keras and explores how changing the stride affects the output.
 
@@ -186,7 +186,7 @@ Changing this value allows us to observe how the convolution operation behaves w
 
 ---
 
-## 📈 Expected Learning Outcomes
+## Expected Learning Outcomes
 
 After completing this project, you should be able to:
 
@@ -199,7 +199,7 @@ After completing this project, you should be able to:
 
 ---
 
-## ⚖️ Stride vs Pooling
+## Stride vs Pooling
 
 Both striding and pooling can reduce spatial dimensions, but they work differently.
 
@@ -215,7 +215,7 @@ Modern CNN architectures often use **strided convolutions** as an alternative to
 
 ---
 
-## 💡 Important Observation
+## Important Observation
 
 A higher stride can make CNNs computationally more efficient by reducing the spatial size of feature maps.
 
@@ -235,7 +235,7 @@ Therefore, stride should be selected carefully depending on the architecture and
 
 ---
 
-## 🚀 Possible Improvements
+## Possible Improvements
 
 This demonstration can be extended by:
 
@@ -250,7 +250,7 @@ This demonstration can be extended by:
 
 ---
 
-## 📚 Key Takeaway
+## Key Takeaway
 
 This project provides a practical introduction to **striding in CNNs using Keras and MNIST**.
 
@@ -262,6 +262,6 @@ Understanding striding is essential for understanding how modern CNN architectur
 
 ---
 
-## 👨‍💻 Project Purpose
+## Project Purpose
 
 This project is part of my hands-on **Deep Learning and Computer Vision learning journey**, where I am implementing important neural-network concepts practically instead of learning them only theoretically.
